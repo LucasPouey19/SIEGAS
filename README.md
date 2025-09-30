@@ -27,7 +27,7 @@ O Siega é uma aplicação web, projetada para otimizar a administração de ins
 ## Instalação
 Clone o repositório e instale as dependências:
 
-git clone https://github.com/usuario/projeto.git
+git clone https://github.com/LucasPouey19/SIEGA.git
 
 cd backend
 npm install
